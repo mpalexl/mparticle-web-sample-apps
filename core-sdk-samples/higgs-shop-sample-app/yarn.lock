@@ -2351,10 +2351,10 @@
   resolved "https://registry.yarnpkg.com/@types/mime/-/mime-3.0.1.tgz#5f8f2bca0a5863cb69bc0b0acd88c96cb1d4ae10"
   integrity sha512-Y4XFY5VJAuw0FgAqPNd6NNoV44jbq9Bz2L7Rh/J6jLTiHBSBJa9fxqQIvkIld4GsoDOcCbvzOUAbLPsSKKg+uA==
 
-"@types/mparticle__web-sdk@^2.20.0":
-  version "2.20.0"
-  resolved "https://registry.yarnpkg.com/@types/mparticle__web-sdk/-/mparticle__web-sdk-2.20.0.tgz#e090c1f341034a18532e98b58aeb7a928d9e901d"
-  integrity sha512-8nCMF+QN1nlYvu1DLmutJUZWuWJEsv/YQkjcv8bNJF1erA2FMW2ojm4OsFLFzqoal26+49ErYaieHh6Va3nZDQ==
+"@types/mparticle__web-sdk@^2.20.4":
+  version "2.20.4"
+  resolved "https://registry.yarnpkg.com/@types/mparticle__web-sdk/-/mparticle__web-sdk-2.20.4.tgz#b2bd2ded66de4e53b01771a78a0b5d7f87a89ae8"
+  integrity sha512-Tc0+w/cIxiveM5Ktg+EbdF9pIxhotI/I5iofxsKi47G2adSjCxEgIjWcBkS4/a5MOTQG4vvt7NwbZw+XwCCftQ==
   dependencies:
     "@mparticle/event-models" "^1.1.3"
 
